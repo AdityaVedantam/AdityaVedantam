@@ -74,9 +74,9 @@ I'm a data professional turned content creator, now pivoting into the AI space.
 
 ## 📫 Let's Connect
 
-- 💼 [LinkedIn](https://linkedin.com/in/YOUR-LINKEDIN)
-- 🎥 [YouTube](https://youtube.com/@YOUR-CHANNEL)
-- 📧 your.email@gmail.com
+- 💼 [LinkedIn](https://www.linkedin.com/in/aditya-vedantam-3047151a2/)
+- 🎥 [YouTube](https://www.youtube.com/@AdityaVedantam)
+- 📧 vedantamaditya113@gmail.com
 
 ---
 
